@@ -1,1 +1,1 @@
-- [hmans.io](http://hmans.io), the blog of Hendrik Mans
+- [hmans.io](http://hmans.io), the blog of Hendrik Mans ([source](https://github.com/hmans/hmans_me))
