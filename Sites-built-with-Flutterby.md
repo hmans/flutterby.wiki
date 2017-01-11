@@ -1,1 +1,1 @@
-- http://hmans.io
+- [hmans.io](http://hmans.io), the blog of Hendrik Mans
